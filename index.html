@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Summary Tool</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="panel">
+        <header class="panel__header">
+          <p class="eyebrow">AI-powered writing helper</p>
+          <h1>Summary Tool</h1>
+          <p class="subtitle">Paste any long text and get a quick, readable summary.</p>
+        </header>
+
+        <div class="grid">
+          <label class="input-card" for="sourceText">
+            <div class="card-heading">
+              <h2>Original text</h2>
+              <span id="wordCount" aria-live="polite">0 words</span>
+            </div>
+            <textarea
+              id="sourceText"
+              placeholder="Paste article notes, meeting transcript, or long message here..."
+            ></textarea>
+          </label>
+
+          <section class="input-card output-card" aria-live="polite">
+            <div class="card-heading">
+              <h2>Summary</h2>
+              <button id="copyBtn" type="button" class="ghost-btn">Copy</button>
+            </div>
+            <p id="outputText" class="output-placeholder">
+              Your concise summary will appear here.
+            </p>
+          </section>
+        </div>
+
+        <footer class="actions">
+          <div class="controls">
+            <label for="sentenceCount">Summary length</label>
+            <select id="sentenceCount">
+              <option value="2">Short (2 sentences)</option>
+              <option value="3" selected>Balanced (3 sentences)</option>
+              <option value="5">Detailed (5 sentences)</option>
+            </select>
+          </div>
+          <button id="summarizeBtn" type="button" class="primary-btn">Summarize</button>
+        </footer>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
